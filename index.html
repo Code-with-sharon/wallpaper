@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DarkCanvas | Premium Dark Wallpapers</title>
+    <meta name="description" content="Download the most stunning, premium dark wallpapers for your desktop and mobile devices.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="main-header" class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-text">Dark<span class="logo-accent">Canvas</span></span>
+            </a>
+            
+            <nav class="categories-menu">
+                <ul class="nav-links">
+                    <li><a href="#" class="active" data-category="all">Home</a></li>
+                    <li><a href="#" data-category="abstract">Abstract</a></li>
+                    <li><a href="#" data-category="nature">Nature</a></li>
+                    <li><a href="#" data-category="cyberpunk">Cyberpunk</a></li>
+                    <li><a href="#" data-category="minimalist">Minimalist</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="btn btn-signin" id="signin-btn">Sign In</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Embrace the <span class="highlight">Darkness</span></h1>
+                <p>Curated 4K dark wallpapers for a premium aesthetic experience. Elevate your screens with our stunning collection.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" id="explore-btn">Explore Collection</button>
+                    <button class="btn btn-secondary" id="trending-btn">Trending Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section" id="gallery">
+            <div class="section-header">
+                <h2>Featured Wallpapers</h2>
+                <div class="filters">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="new">New</button>
+                    <button class="filter-btn" data-category="popular">Popular</button>
+                </div>
+            </div>
+
+            <div class="wallpaper-grid" id="wallpaper-grid">
+                <!-- Wallpaper Item 1 -->
+                <div class="wallpaper-card" data-category="abstract popular">
+                    <div class="img-container">
+                        <img src="assets/abstract_dark.png" alt="Abstract Dark Wallpaper" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="btn btn-download">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                                Download
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Neon Geometry</h3>
+                        <p>Abstract</p>
+                    </div>
+                </div>
+
+                <!-- Wallpaper Item 2 -->
+                <div class="wallpaper-card" data-category="nature new">
+                    <div class="img-container">
+                        <img src="assets/nature_dark.png" alt="Dark Nature Forest Wallpaper" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="btn btn-download">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                                Download
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Midnight Pine</h3>
+                        <p>Nature</p>
+                    </div>
+                </div>
+
+                <!-- Wallpaper Item 3 -->
+                <div class="wallpaper-card" data-category="cyberpunk popular">
+                    <div class="img-container">
+                        <img src="assets/cyberpunk_dark.png" alt="Cyberpunk City Dark Wallpaper" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="btn btn-download">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                                Download
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Neon Rain</h3>
+                        <p>Cyberpunk</p>
+                    </div>
+                </div>
+
+                <!-- Wallpaper Item 4 -->
+                <div class="wallpaper-card" data-category="minimalist new">
+                    <div class="img-container">
+                        <img src="assets/minimalist_dark.png" alt="Minimalist Dark Wallpaper" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="btn btn-download">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                                Download
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Deep Space</h3>
+                        <p>Minimalist</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="logo-text">Dark<span class="logo-accent">Canvas</span></span>
+                <p>The ultimate destination for premium dark wallpapers.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Explore</h4>
+                    <a href="#">Categories</a>
+                    <a href="#">Trending</a>
+                    <a href="#">New Arrivals</a>
+                </div>
+                <div class="link-group">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DarkCanvas. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
